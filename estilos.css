@@ -1,0 +1,21 @@
+html {
+  scroll-behavior: smooth;
+}
+
+.hero {
+  background-color: #f5f8ff;
+}
+
+.hero-box {
+  color: white;
+  background-color: #315da8;
+}
+
+.card {
+  border: 0;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  transition: transform 0.2s;
+}
